@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitap Köşesi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#giris">Kitap Köşesi</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menü</button>
+    <nav id="menu">
+      <a href="#kitaplar">Kitaplar</a>
+      <a href="#yazarlar">Yazarlar</a>
+      <a href="#oneriler">Öneriler</a>
+      <a href="#ipuclari">İpuçları</a>
+      <a href="#sss">SSS</a>
+      <a href="#iletisim">İletişim</a>
+      <button id="tema" type="button">Tema</button>
+    </nav>
+  </header>
+  <main>
+    <section id="giris">
+      <h1>Sıradaki kitabını<br>burada bul.</h1>
+      <p>Klasiklerden kısa tanıtımlar ve okuma önerileri.</p>
+      <a class="btn" href="#kitaplar">Kitapları gör</a>
+    </section>
+    <section id="kitaplar">
+      <h2>Kitaplar</h2>
+      <div class="kategoriler"><button type="button" data-kat="hepsi" aria-pressed="true">Tümü</button><button type="button" data-kat="turk" aria-pressed="false">Türk klasikleri</button><button type="button" data-kat="dunya" aria-pressed="false">Dünya klasikleri</button><button type="button" data-kat="polisiye" aria-pressed="false">Polisiye</button><button type="button" data-kat="bilim" aria-pressed="false">Bilim kurgu</button></div>
+      <input id="ara" type="search" placeholder="Kitap veya yazar ara" aria-label="Kitap veya yazar ara">
+      <p id="bos" hidden>Aramana uyan kitap bulunamadı.</p>
+      <div class="slider" id="slider">
+        <article data-kat="dunya"><h3>Suç ve Ceza</h3><p>Dostoyevski. Bir cinayetin ardından vicdanıyla boğuşan genç Raskolnikov’un hikâyesi.</p><details><summary>Ayrıntılar</summary><p>Temalar: vicdan, suçluluk, adalet.</p></details></article>
+        <article data-kat="turk"><h3>Çalıkuşu</h3><p>Reşat Nuri Güntekin. Feride’nin Anadolu’da öğretmenlik yaparken büyümesini anlatır.</p><details><summary>Ayrıntılar</summary><p>Temalar: aşk, gurur, öğretmenlik.</p></details></article>
+        <article data-kat="dunya"><h3>Sefiller</h3><p>Victor Hugo. Eski mahkûm Jean Valjean’ın yeni bir hayat kurma çabası.</p><details><summary>Ayrıntılar</summary><p>Temalar: adalet, merhamet, yoksulluk.</p></details></article>
+        <article data-kat="turk"><h3>Kürk Mantolu Madonna</h3><p>Sabahattin Ali. İçine kapanık Raif Efendi’nin Berlin’de yaşadığı aşk.</p><details><summary>Ayrıntılar</summary><p>Temalar: aşk, yalnızlık, hatıralar.</p></details></article>
+        <article data-kat="dunya"><h3>Dönüşüm</h3><p>Franz Kafka. Bir sabah böceğe dönüşmüş halde uyanan Gregor Samsa’nın ailesinden kopuşu.</p><details><summary>Ayrıntılar</summary><p>Temalar: yabancılaşma, aile, yalnızlık.</p></details></article>
+  <article data-kat="dunya"><h3>Küçük Prens</h3><p>Antoine de Saint-Exupéry. Gezegenleri dolaşan küçük bir çocuğun dostluk ve sevgiyi keşfetmesi.</p><details><summary>Ayrıntılar</summary><p>Temalar: dostluk, sevgi, sorumluluk.</p></details></article>
+  <article data-kat="turk"><h3>İnce Memed</h3><p>Yaşar Kemal. Çukurova’da ağa zulmüne başkaldıran genç Memed’in hikâyesi.</p><details><summary>Ayrıntılar</summary><p>Temalar: adalet, özgürlük, direniş.</p></details></article>
+  <article data-kat="dunya"><h3>Gurur ve Önyargı</h3><p>Jane Austen. Elizabeth ile Darcy’nin ilk izlenimlerini aşarak birbirini tanıması.</p><details><summary>Ayrıntılar</summary><p>Temalar: aşk, aile, sınıf farkı.</p></details></article>
+        <article data-kat="turk"><h3>Aşk-ı Memnu</h3><p>Halid Ziya Uşaklıgil. Bir yalıda yasak bir aşkın aileyi sarsması.</p><details><summary>Ayrıntılar</summary><p>Temalar: aşk, aile, ihanet.</p></details></article>
+  <article data-kat="polisiye"><h3>Doğu Ekspresinde Cinayet</h3><p>Agatha Christie. Karda kalan trende Poirot’nun çözmeye çalıştığı cinayet.</p><details><summary>Ayrıntılar</summary><p>Temalar: adalet, gizem.</p></details></article>
+  <article data-kat="polisiye"><h3>Baskerville’lerin Köpeği</h3><p>Arthur Conan Doyle. Sherlock Holmes bir aile lanetinin ardındaki gerçeği arar.</p><details><summary>Ayrıntılar</summary><p>Temalar: gizem, mantık.</p></details></article>
+  <article data-kat="polisiye"><h3>İstanbul Hatırası</h3><p>Ahmet Ümit. Başkomser Nevzat, şehrin tarihiyle bağlantılı cinayetleri araştırır.</p><details><summary>Ayrıntılar</summary><p>Temalar: tarih, şehir, suç.</p></details></article>
+  <article data-kat="bilim"><h3>1984</h3><p>George Orwell. Sürekli gözetlenen bir toplumda Winston’ın direnişi.</p><details><summary>Ayrıntılar</summary><p>Temalar: özgürlük, gözetim.</p></details></article>
+  <article data-kat="bilim"><h3>Fahrenheit 451</h3><p>Ray Bradbury. Kitapların yakıldığı bir gelecekte sorgulamaya başlayan itfaiyeci.</p><details><summary>Ayrıntılar</summary><p>Temalar: sansür, bilgi.</p></details></article>
+      </div>
+      <div class="controls"><button id="prev">Önceki</button><button id="next">Sonraki</button></div>
+    </section>
+    <section id="yazarlar">
+      <h2>Yazarlar</h2>
+      <ol class="timeline">
+        <li><h3>Victor Hugo</h3><p>Fransız edebiyatında romantizmin öncülerindendir.</p></li>
+        <li><h3>Fyodor Dostoyevski</h3><p>İnsan psikolojisini derinlemesine işleyen Rus romancı.</p></li>
+        <li><h3>Reşat Nuri Güntekin</h3><p>Anadolu’yu sade bir dille anlatan Türk romancı.</p></li>
+        <li><h3>Sabahattin Ali</h3><p>Toplumu ve bireyin yalnızlığını işleyen Türk yazar.</p></li>
+      </ol>
+    </section>
+    <section id="oneriler">
+      <h2>Öneriler</h2>
+      <ul class="skills">
+        <li>Psikolojik roman <strong>Suç ve Ceza</strong></li>
+        <li>Aşk <strong>Kürk Mantolu Madonna</strong></li>
+        <li>Toplumsal roman <strong>Sefiller</strong></li>
+        <li>Büyüme hikâyesi <strong>Çalıkuşu</strong></li>
+      </ul>
+    </section>
+    <section id="ipuclari">
+      <h2>Okuma ipuçları</h2>
+      <ol class="timeline">
+        <li><h3>Küçük başla</h3><p>Günde 10 sayfa bile düzenli okuma alışkanlığı kazandırır.</p></li>
+        <li><h3>Not al</h3><p>Seni etkileyen fikirleri kendi cümlelerinle yaz.</p></li>
+        <li><h3>Telefonu uzaklaştır</h3><p>Sessiz bir köşe dikkatini toplamana yardım eder.</p></li>
+      </ol>
+    </section>
+    <section id="sss">
+      <h2>Sık sorulanlar</h2>
+      <details><summary>Klasiklere hangi kitapla başlamalıyım?</summary><p>Küçük Prens veya Dönüşüm kısa oldukları için iyi bir başlangıçtır.</p></details>
+      <details><summary>Kitap önerebilir miyim?</summary><p>Evet, aşağıdaki formu kullanabilirsin.</p></details>
+    </section>
+    <section id="iletisim">
+      <h2>Kitap öner</h2>
+      <form id="form">
+        <label>Adınız <input name="ad" required></label>
+        <label>Öneriniz <textarea name="mesaj" rows="4" required></textarea></label>
+        <button class="btn">E-posta oluştur</button>
+      </form>
+      <p><a href="mailto:ornek@mail.com">ornek@mail.com</a></p>
+    </section>
+  </main>
+  <footer>© <span id="yil"></span> Kitap Köşesi</footer>
+  <script src="script.js"></script>
+</body>
+</html>
